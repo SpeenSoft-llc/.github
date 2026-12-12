@@ -19,9 +19,12 @@ websites, e-commerce platforms and custom business applications.
 - Payment API and webhook integration
 - Intelligent business automation
 
-## Company presentation
+## 📘 Company Presentation
 
-[View SpeenSoft Corporate Presentation (PDF)](./SpeenSoft_Company_Presentation.pdf)
+Explore our payment integration expertise,
+software solutions and company vision.
+
+[![View Presentation](https://img.shields.io/badge/Company_Presentation-View_PDF-0026FF?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/SpeenSoft-llc/.github/blob/main/SpeenSoft_Company_Presentation.pdf)
 
 ## Our flagship software project — Zenis 2.0
 

@@ -2,10 +2,34 @@
 
 ### We code your business.
 
-**Programming since 1986 · SpeenSoft since 1987**
+**Payment Integration · Business Software · AI Solutions**
 
-From Commodore BASIC to modern artificial intelligence,
-we build software that transforms business ideas into reality.
+Programming since 1986. SpeenSoft since 1987.
+
+We specialize in integrating payment methods into existing
+websites, e-commerce platforms and custom business applications.
+
+## Our core expertise
+
+- Payment gateway development
+- WooCommerce payment integrations
+- Custom website payment solutions
+- Hosted checkout and payment links
+- Transaction reconciliation
+- Payment API and webhook integration
+- Intelligent business automation
+
+## Company presentation
+
+[View SpeenSoft Corporate Presentation (PDF)](./SpeenSoft_Company_Presentation.pdf)
+
+## Our flagship software project — Zenis 2.0
+
+**AI creates it. Zenis manages it.**
+
+An intelligent CMS designed to bring existing websites
+under professional content management while preserving
+their original design and functionality.
 
 [![Website](https://img.shields.io/badge/Website-speensoft.com-0078D4?style=for-the-badge)](https://speensoft.com)
 ![Development](https://img.shields.io/badge/Development-Active-success?style=for-the-badge)
